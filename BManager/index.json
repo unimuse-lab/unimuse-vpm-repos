@@ -74,6 +74,16 @@
           "author": { "name": "UniMuse.lab" },
           "url": "https://github.com/unimuse-lab/BManager/releases/download/v1.4.0/com.unimuse.bmanager-v1.4.0.zip",
           "dependencies": {}
+        },
+        "1.5.0": {
+          "name": "com.unimuse.bmanager",
+          "displayName": "BManager",
+          "description": "BOOTH item management tool for Unity Editor.",
+          "version": "1.5.0",
+          "unity": "2022.3",
+          "author": { "name": "UniMuse.lab" },
+          "url": "https://github.com/unimuse-lab/BManager/releases/download/v1.5.0/com.unimuse.bmanager-v1.5.0.zip",
+          "dependencies": {}
         }
       }
     }
